@@ -1,7 +1,9 @@
 目前正在進行的 Django Channels 翻譯專案。歡迎一起翻譯。未來目標是希望能夠將翻譯補全後整合進入 Channels 專案內。
 
 ```
-目前共同翻譯方式採 [Transifex 線上翻譯](https://www.transifex.com/Channels-zhTW/public/)，請先加入專案，翻譯完成後可以在 [Github issue](https://github.com/chairco/Channels-docs-zh-TW/issues) 發起，接著會將您發佈的翻譯內容審核。
+目前共同翻譯方式採 [Transifex 線上翻譯](https://www.transifex.com/Channels-zhTW/public/)，
+請先加入專案，翻譯完成後可以在 [Github issue](https://github.com/chairco/Channels-docs-zh-TW/issues) 發起，
+接著會將您發佈的翻譯內容審核。
 ```
 
 
