@@ -1,12 +1,14 @@
-目前正在進行的 Django Channels 翻譯專案。歡迎一起翻譯，目前共同翻譯方式採 [Transifex 線上翻譯](https://www.transifex.com/Channels-doc-tw/public/)，請先加入專案，翻譯完成後可以在 [github issue](https://github.com/chairco/Channels-tw-doc/issues) 發起，接著會將您發佈的翻譯內容審核。
+目前正在進行的 Django Channels 翻譯專案。歡迎一起翻譯。未來目標是希望能夠將翻譯補全後整合進入 Channels 專案內。
 
-未來目標是希望能夠將翻譯補全後整合進入 Channels 專案內。
+```
+目前共同翻譯方式採 [Transifex 線上翻譯](https://www.transifex.com/Channels-zhTW/public/)，請先加入專案，翻譯完成後可以在 [Github issue](https://github.com/chairco/Channels-docs-zh-TW/issues) 發起，接著會將您發佈的翻譯內容審核。
+```
 
 
 相關網站請參考:
 
-* Transifex 線上翻譯 [Channels-doc-tw](https://www.transifex.com/Channels-doc-tw/public/)
-* 翻譯文件 [Channels-doc-tw](http://channels-doc.readthedocs.io/zh_TW/latest/)
+* Transifex 線上翻譯 [Channels-doc-tw](https://www.transifex.com/Channels-zhTW/public/)
+* 翻譯文件 [Channels-doc-tw](http://channels-docs-zhtw.readthedocs.io/zh_TW/latest/)
 * 原專案文件 [Channels](http://channels.readthedocs.io/en/latest/) 
 * Channels 範例 [線上聊天室](https://github.com/jacobian/channels-example)
 
