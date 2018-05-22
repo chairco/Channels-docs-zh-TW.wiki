@@ -102,17 +102,6 @@ source_lang = en
 接著將 RTD 內的專案設定指向 github 位置，每一次 push 新的程式碼就會 trigger RTD 並且自動建置靜態文件頁面網站囉。
 
 
-## 感謝[貢獻者](https://www.transifex.com/Channels-doc-tw/teams/72101/zh_TW/)
-這個翻譯感謝參與 [PyConTW 2017.3 Sprint](https://www.meetup.com/Taipei-py/events/238139601/?_cookie-check=RCk0Puwq5Y-alyDD) 活動的夥伴。沒有你們這個翻譯應該不會有太多進展(根據字母排序)：
 
-+ Adrian Liaw (@adrianliaw)
-+ Cropse (@cropse)
-+ hsiao yi (@hsiaoyi0504)
-+ Hsiang Hung (@linusonwork0325)
-+ Jason (@chairco)
-+ Larry Huang (@larry0220)
-+ Yuan CHAO (@yuanchao)
-+ YUN CHEN (@sayhi5)
-+ SpongeYao
-+ Wonder Chang (@wonderchang)
-+ Zong-han Xie (@xingularity)
+
+這個翻譯感謝參與 [PyConTW 2017.3 Sprint](https://www.meetup.com/Taipei-py/events/238139601/?_cookie-check=RCk0Puwq5Y-alyDD) 活動的夥伴
